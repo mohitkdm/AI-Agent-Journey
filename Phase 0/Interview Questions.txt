@@ -106,3 +106,20 @@ Day 7
 88. finally kya karta hai?
 89. raise keyword kya karta hai?
 90. Specific exception handle karna better kyun hai?
+
+Day 8
+91. What is OOP?
+92. What is a class?
+93. What is an object?
+94. Difference between class and object?
+95. What is __init__()?
+96. Why do we use self?
+97. What is an instance variable?
+98. What is an instance method?
+99. Can one class have multiple objects?
+100. Can different objects have different values?
+101. What happens when an object is created?
+102. What is a constructor?
+103. Why is OOP useful?
+104. Give a real-world example of OOP.
+105. Difference between a function and a method?
